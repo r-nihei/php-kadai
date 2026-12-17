@@ -1,0 +1,32 @@
+/* 画面全体：外側のすき間を無くして、背景をうすい灰色にする */
+body {
+    margin: 0;
+    background-color: #f4f5f7;
+}
+
+/* 中身を入れる箱：幅は 820px までにして、真ん中に置く */
+main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* 投稿1つぶんの白い箱：角を丸くして、下にすき間をあける */
+.card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+}
+
+/* 上の白い帯：中のリンクを横1列に並べる */
+nav {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    align-items: center;
+}
