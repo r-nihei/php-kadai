@@ -85,27 +85,27 @@ $row = $result->fetch_assoc();
 <!-- form の名・姓・メールの欄に、取り出した値を先に入れる
      出すときは HTML のエスケープをする -->
 
+<!-- 入力欄の見た目の決まり（form.css）を読み込む -->
+<link rel="stylesheet" href="form.css">
+
 <!-- form を作る -->
 <form method="POST">
-    <!-- 表にして、欄の左のはしをそろえる -->
-    <table>
-        <tr>
-            <td>名</td>
-            <td><input type="text" name="first_name" value="<?php echo htmlspecialchars($row["first_name"]); ?>"></td>
-        </tr>
-        <tr>
-            <td>姓</td>
-            <td><input type="text" name="last_name" value="<?php echo htmlspecialchars($row["last_name"]); ?>"></td>
-        </tr>
-        <tr>
-            <td>メールアドレス</td>
-            <td><input type="text" name="email" value="<?php echo htmlspecialchars($row["email"]); ?>"></td>
-        </tr>
-        <tr>
-            <td>パスワード</td>
-            <td><input type="password" name="password"></td>
-        </tr>
-    </table>
+    <div class="row">
+        <label for="first_name">名</label>
+        <input type="text" name="first_name" id="first_name" value="<?php echo htmlspecialchars($row["first_name"]); ?>">
+    </div>
+    <div class="row">
+        <label for="last_name">姓</label>
+        <input type="text" name="last_name" id="last_name" value="<?php echo htmlspecialchars($row["last_name"]); ?>">
+    </div>
+    <div class="row">
+        <label for="email">メールアドレス</label>
+        <input type="text" name="email" id="email" value="<?php echo htmlspecialchars($row["email"]); ?>">
+    </div>
+    <div class="row">
+        <label for="password">パスワード</label>
+        <input type="password" name="password" id="password">
+    </div>
     <button type="submit">保存する</button>
 </form>
 

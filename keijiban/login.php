@@ -37,19 +37,19 @@ if (isset($_POST['email'])) {
 }
 ?>
 
+<!-- 入力欄の見た目の決まり（form.css）を読み込む -->
+<link rel="stylesheet" href="form.css">
+
 <!-- ログインの form（name に付けた名前が $_POST の [ ] に入る） -->
 <form method="POST">
-    <!-- 表にして、欄の左のはしをそろえる -->
-    <table>
-        <tr>
-            <td>メールアドレス</td>
-            <td><input type="text" name="email"></td>
-        </tr>
-        <tr>
-            <td>パスワード</td>
-            <td><input type="password" name="password"></td>
-        </tr>
-    </table>
+    <div class="row">
+        <label for="email">メールアドレス</label>
+        <input type="text" name="email" id="email">
+    </div>
+    <div class="row">
+        <label for="password">パスワード</label>
+        <input type="password" name="password" id="password">
+    </div>
     <button type="submit">ログイン</button>
 </form>
 

@@ -1,0 +1,11 @@
+/* 入力欄の1行：名前の字と欄を横に並べて、下にすき間をあける */
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+/* 名前の字：幅をそろえて、欄の左のはしを縦1本にそろえる */
+label {
+    width: 130px;
+}
