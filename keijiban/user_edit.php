@@ -87,10 +87,25 @@ $row = $result->fetch_assoc();
 
 <!-- form を作る -->
 <form method="POST">
-    名 <input type="text" name="first_name" value="<?php echo htmlspecialchars($row["first_name"]); ?>">
-    姓 <input type="text" name="last_name" value="<?php echo htmlspecialchars($row["last_name"]); ?>">
-    メールアドレス <input type="text" name="email" value="<?php echo htmlspecialchars($row["email"]); ?>">
-    パスワード <input type="password" name="password">
+    <!-- 表にして、欄の左のはしをそろえる -->
+    <table>
+        <tr>
+            <td>名</td>
+            <td><input type="text" name="first_name" value="<?php echo htmlspecialchars($row["first_name"]); ?>"></td>
+        </tr>
+        <tr>
+            <td>姓</td>
+            <td><input type="text" name="last_name" value="<?php echo htmlspecialchars($row["last_name"]); ?>"></td>
+        </tr>
+        <tr>
+            <td>メールアドレス</td>
+            <td><input type="text" name="email" value="<?php echo htmlspecialchars($row["email"]); ?>"></td>
+        </tr>
+        <tr>
+            <td>パスワード</td>
+            <td><input type="password" name="password"></td>
+        </tr>
+    </table>
     <button type="submit">保存する</button>
 </form>
 

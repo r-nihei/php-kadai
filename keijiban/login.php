@@ -39,8 +39,17 @@ if (isset($_POST['email'])) {
 
 <!-- ログインの form（name に付けた名前が $_POST の [ ] に入る） -->
 <form method="POST">
-    メールアドレス <input type="text" name="email">
-    パスワード <input type="password" name="password">
+    <!-- 表にして、欄の左のはしをそろえる -->
+    <table>
+        <tr>
+            <td>メールアドレス</td>
+            <td><input type="text" name="email"></td>
+        </tr>
+        <tr>
+            <td>パスワード</td>
+            <td><input type="password" name="password"></td>
+        </tr>
+    </table>
     <button type="submit">ログイン</button>
 </form>
 
